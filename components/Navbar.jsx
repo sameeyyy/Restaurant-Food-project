@@ -8,6 +8,7 @@ import NavbarSkeleton from "./Skeleton/NavbarSkeleton";
 function Navbar() {
   const [open, setOpen] = useState(false);
   const [loading, setLoading] = useState(true);
+
   useEffect(() => {
     const timer = setTimeout(() => setLoading(false), 700);
     return () => clearTimeout(timer);
@@ -23,6 +24,12 @@ function Navbar() {
             <img src={foodies} alt="Restaurant Logo" className="logo" />
           </Link>
         </div>
+        <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+        <label for="menu-toggle" class="hamburger">
+          <div></div>
+          <div></div>
+          <div></div>
+        </label>
         <ul className="menu-items">
           <li>
             <Link to="/" className="home-about-link">

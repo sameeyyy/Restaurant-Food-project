@@ -1,0 +1,132 @@
+.dishes-container {
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #fdfbfb, #ebedee);
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+}
+
+.dishes-container input[type="text"] {
+  width: 100%;
+  max-width: 500px;
+  display: block;
+  margin: 0 auto 50px;
+  padding: 15px 30px;
+  font-size: 1.1rem;
+  border-radius: 50px;
+  border: none;
+  outline: none;
+  background: #fff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.dishes-container input[type="text"]:focus {
+  box-shadow: 0 0 20px rgba(255, 107, 107, 0.4);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.dish-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 25px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+
+}
+
+.dish-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+}
+
+.dish-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-top-left-radius: 25px;
+  border-top-right-radius: 25px;
+  transition: transform 0.5s ease;
+}
+
+.dish-card:hover img {
+  transform: scale(1.1);
+}
+
+.dish-card h3 {
+  margin: 15px 0 5px;
+  font-size: 1.3rem;
+  color: #333;
+  font-weight: 600;
+}
+
+.dish-card p {
+  margin: 5px 0;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.btn-div {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.order-btn,
+.add-btn {
+  flex: 1;
+  padding: 10px 15px;
+  font-weight: 500;
+  font-size: 0.95rem;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.order-btn {
+  background: linear-gradient(45deg, #ff6b6b, #ff8787);
+  color: #fff;
+  box-shadow: 0 5px 15px rgba(255, 107, 107, 0.4);
+}
+
+.order-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(255, 107, 107, 0.6);
+}
+
+.add-btn {
+  background: linear-gradient(45deg, #ffd93d, #ffc107);
+  color: #333;
+  box-shadow: 0 5px 15px rgba(255, 217, 61, 0.4);
+}
+
+.add-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(255, 217, 61, 0.6);
+}
+
+.row p {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #555;
+  margin-top: 40px;
+}
+
+@media (max-width: 768px) {
+  .btn-div {
+    flex-direction: column;
+  }
+
+  .btn-div button {
+    width: 100%;
+  }
+}
